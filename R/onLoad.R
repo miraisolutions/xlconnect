@@ -58,14 +58,14 @@
   sharedPaths <- tryCatch({
     c(
       xlcEnsureDependenciesFor(
-      paste0(apachePrefix, "/poi/poi-ooxml-full/6.0.0/poi-ooxml-full-6.0.0.jar"), "poi-ooxml-full.jar",
-      "6.0.0",  libname, pkgname),
+      paste0(apachePrefix, "/poi/poi-ooxml-full/6.0.1/poi-ooxml-full-6.0.1.jar"), "poi-ooxml-full.jar",
+      "6.0.1",  libname, pkgname),
     xlcEnsureDependenciesFor(
-      paste0(apachePrefix, "/poi/poi-ooxml/6.0.0/poi-ooxml-6.0.0.jar"), "poi-ooxml.jar",
-      "6.0.0",  libname, pkgname, debianpkg = "libapache-poi-java", rpmpkg="apache-poi"),
+      paste0(apachePrefix, "/poi/poi-ooxml/6.0.1/poi-ooxml-6.0.1.jar"), "poi-ooxml.jar",
+      "6.0.1",  libname, pkgname, debianpkg = "libapache-poi-java", rpmpkg="apache-poi"),
     xlcEnsureDependenciesFor(
-      paste0(apachePrefix, "/poi/poi/6.0.0/poi-6.0.0.jar"), "poi.jar",
-      "6.0.0",  libname, pkgname, debianpkg = "libapache-poi-java", rpmpkg="apache-poi"),
+      paste0(apachePrefix, "/poi/poi/6.0.1/poi-6.0.1.jar"), "poi.jar",
+      "6.0.1",  libname, pkgname, debianpkg = "libapache-poi-java", rpmpkg="apache-poi"),
     xlcEnsureDependenciesFor(
       paste0(apachePrefix, "/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar"), "commons-compress.jar",
       "1\\.(2[8-9]|[3-9][0-9]).*",  libname, pkgname, debianpkg = "libcommons-compress-java", rpmpkg="apache-commons-compress"),
