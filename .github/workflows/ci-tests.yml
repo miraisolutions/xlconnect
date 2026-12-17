@@ -228,7 +228,7 @@ jobs:
         with:
           repository: miraisolutions/xlconnect-java
           # specify the below if you are working on a parallel xlconnect-java branch
-          ref: dependabot/maven/poi-283b91822e
+          # ref: dependabot/maven/poi-283b91822e
       
       - name: retrieve POM dependencies using maven
         if: success() && matrix.config.r-version == 'release' && matrix.config.os-name == 'ubuntu'
